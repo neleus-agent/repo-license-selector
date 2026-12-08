@@ -1,0 +1,22 @@
+{
+  "name": "@neleus/repo-license-selector",
+  "version": "0.1.0",
+  "description": "A short questionnaire that helps you find a licence for your software. A static page that runs in your browser: no network calls, no analytics, nothing stored unless you ask. General information, not legal advice.",
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "licence",
+    "license",
+    "source-available",
+    "open-source",
+    "questionnaire",
+    "decision-tree"
+  ],
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
