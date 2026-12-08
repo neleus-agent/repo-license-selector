@@ -73,11 +73,12 @@ npm start            # http://127.0.0.1:4173/
 ## Where the content comes from
 
 The questions and licence facts come from a legal information review dated
-2026-12-07. For every licence except AGPL-3.0, that review read the official
-text at the address the tool links to; AGPL-3.0 was read in two published
-copies (see the caution markers below). It also checked the SPDX identifier
-against the SPDX licence list and the approval status against the licence list
-of the Open Source Initiative.
+2026-12-07. For every licence, the rights were read in the official text.
+AGPL-3.0 was read in two published copies on that date, because the
+publisher's site could not be reached, and checked against the official text
+on 2026-12-08. The review also checked the SPDX identifier against the SPDX
+licence list and the approval status against the licence list of the Open
+Source Initiative.
 
 ### Which licences are covered, and why these
 
@@ -119,8 +120,7 @@ own, because it is common and widely misunderstood.
 
 | Label | Meaning |
 |---|---|
-| Verified | The rights were read in the official licence text on the content date. |
-| Verified against a copy | The publisher's own site could not be reached, so the text was read in the copies published by the Open Source Initiative and by SPDX. This applies to AGPL-3.0. |
+| Verified | The rights were read in the official licence text. |
 | search-level | A single fact taken from a search summary of a page, not from the page itself. |
 | not verified | A single fact that rests on general knowledge only. |
 | Analysis | A conclusion drawn from the texts, not a sentence found in them. |

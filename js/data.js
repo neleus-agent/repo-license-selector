@@ -8,11 +8,9 @@
  *
  * Source: a legal information review of the licence texts, dated 2026-12-07.
  * Each licence carries a "verification" value from a fixed vocabulary:
- *   "verified"       the rights were read in the official text, at the
- *                    address given in "url", during that review
- *   "verified-copy"  the rights were read in a copy of the text published by
- *                    the Open Source Initiative and by SPDX, because the
- *                    publisher's own site could not be reached that day
+ *   "verified"  the rights were read in the publisher's official text during
+ *               that review. AGPL-3.0 was read in two published copies that
+ *               day and checked against the official text on 2026-12-08.
  * Single facts that rest on a search summary are labelled "search-level";
  * facts that rest on general knowledge are labelled "not verified". A fact
  * introduced with "Analysis:" is a conclusion drawn from the texts, not a
@@ -54,19 +52,16 @@
   };
 
   /* The fixed vocabulary for a licence is verificationValues. The other two labels mark single facts. */
-  var verificationValues = ['verified', 'verified-copy'];
+  var verificationValues = ['verified'];
 
   var labels = {
-    verified: 'Verified: read in the official licence text on 2026-12-07.',
-    'verified-copy': 'Verified against a copy: read on 2026-12-07 in the copies of the text published by the Open Source Initiative and by SPDX, because the publisher\'s own site could not be reached.',
+    verified: 'Verified: read in the official licence text.',
     'search-level': 'search-level: taken from a search summary, not from the page itself',
     'not-verified': 'not verified: general knowledge only'
   };
 
   /* Shown next to the licence name in the compare table when a licence is not plainly "verified". */
-  var labelsShort = {
-    'verified-copy': 'Read in a copy of the text'
-  };
+  var labelsShort = {};
 
   var matrixColumns = [
     { key: 'internalUse', label: 'Free internal commercial use' },
@@ -1012,7 +1007,7 @@
     'agpl-3.0': {
       name: 'GNU Affero General Public License 3.0 (AGPL-3.0)',
       url: 'https://www.gnu.org/licenses/agpl-3.0.html',
-      verification: 'verified-copy',
+      verification: 'verified',
       osi: 'Yes',
       spdx: 'AGPL-3.0-only or AGPL-3.0-or-later',
       adopters: usage(4, '150,000'),

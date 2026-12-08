@@ -125,7 +125,7 @@ strong { font-weight: 700; }
 .licence { margin: 0.9rem 0; padding: 1.1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
 .label { display: block; color: var(--muted); font-size: 0.85rem; }
 .label.verified { color: var(--lime); }
-.label.tree-only, .label.verified-copy { color: var(--warn); }
+.label.tree-only { color: var(--warn); }
 span.label { display: inline; }
 th span.label { display: block; font-weight: 500; }
 dl { display: grid; grid-template-columns: minmax(8rem, auto) 1fr; gap: 0.3rem 1rem; margin: 0.5rem 0; }
@@ -176,7 +176,7 @@ textarea { width: 100%; margin-top: 0.75rem; padding: 0.75rem; background: var(-
   .print-only { display: block; }
   a { color: #000; }
   h4, dt, .label, .label.verified, .label.tree-only, .hint, .help, .muted, .eyebrow, .site-footer { color: #333; }
-  .notes, .label.verified-copy { color: #000; }
+  .notes { color: #000; }
   .licence, .card, fieldset, .disclaimer, .lawyer-why, .advice, .gate { background: #fff; border-color: #777; }
   .disclaimer strong, .badge, .gate h2 { color: #000; border-color: #000; }
   .licence li, .licence dd, .trail li, fieldset { break-inside: avoid; }

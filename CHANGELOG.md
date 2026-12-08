@@ -3,6 +3,11 @@
 Notable changes to this project. Versions follow
 [semantic versioning](https://semver.org/).
 
+## 0.1.1 (2026-12-08)
+
+- AGPL-3.0 is now checked against the official text and labelled verified. No
+  licence fact changed.
+
 ## 0.1.0 (2026-12-08)
 
 First version.

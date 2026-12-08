@@ -78,7 +78,7 @@ test('every licence referenced by a leaf has facts and an official URL', () => {
 });
 
 test('every licence carries a verification label from the fixed vocabulary', () => {
-  assert.deepEqual(D.verificationValues, ['verified', 'verified-copy'], 'the vocabulary changed: review every label');
+  assert.deepEqual(D.verificationValues, ['verified'], 'the vocabulary changed: review every label');
   for (const v of D.verificationValues) assert.ok(D.labels[v], `the vocabulary value "${v}" has no label text`);
   for (const v of D.verificationValues) if (v !== 'verified') assert.ok(D.labelsShort[v], `the vocabulary value "${v}" has no short label for the compare table`);
   for (const [lid, L] of Object.entries(D.licences)) {
