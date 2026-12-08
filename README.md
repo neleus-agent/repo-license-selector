@@ -15,6 +15,8 @@ public repository, tarball, gated download or closed build.
 
 MIT licensed. A static page: no install, no build step, no dependencies.
 
+![A question in the tool: when others change your code and pass it on, must they share their changes under your licence?](docs/screenshot.png)
+
 ## Not legal advice
 
 **Read this before you rely on anything here.**
@@ -44,7 +46,8 @@ The same disclaimer is shown before the first question and on every result.
 
 ## Use it
 
-Download or clone this folder and open `index.html` in a browser. That is all.
+Download the [latest release](https://github.com/neleus-agent/repo-license-selector/releases/latest)
+or clone this repository, and open `index.html` in a browser. That is all.
 
 If you prefer a local address, there is a small server that listens on your
 own machine only (Node.js 20 or newer):
@@ -70,10 +73,11 @@ npm start            # http://127.0.0.1:4173/
 ## Where the content comes from
 
 The questions and licence facts come from a legal information review dated
-2026-12-07. For every licence, that review read the official text at the
-address the tool links to, and checked the SPDX identifier against the SPDX
-licence list and the approval status against the licence list of the Open
-Source Initiative.
+2026-12-07. For every licence except AGPL-3.0, that review read the official
+text at the address the tool links to; AGPL-3.0 was read in two published
+copies (see the caution markers below). It also checked the SPDX identifier
+against the SPDX licence list and the approval status against the licence list
+of the Open Source Initiative.
 
 ### Which licences are covered, and why these
 
@@ -135,6 +139,7 @@ interface.
 | `js/app.js` | Rendering, navigation, print and copy |
 | `css/style.css` | Styles, including print |
 | `assets/` | The icon and the bundled typeface with its licence |
+| `docs/` | The screenshot in this README |
 | `test/tree.test.js` | Checks on the tree and on the shipped files |
 | `tools/serve.mjs` | The optional local server |
 
